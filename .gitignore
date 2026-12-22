@@ -1,0 +1,20 @@
+# Python
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# Node.js
+node_modules/
+
+# Environment files
+.env
+
+# Cache
+.ipynb_checkpoints/
+# Frontend build output
+frontend/dist/
+
+# Model training outputs and temporary files
+*.log
+.DS_Store
